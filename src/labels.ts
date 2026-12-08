@@ -1,0 +1,57 @@
+export const roles: Record<string, string> = { owner: 'Pemilik', admin: 'Admin', staff: 'Staf', driver: 'Sopir' }
+
+export const templates: Record<string, string> = {
+  test: 'Pesan uji',
+  merchant_new_order: 'Order baru ke merchant',
+  booking_created: 'Pesanan diterima',
+  payment_received: 'Pembayaran diterima',
+  booking_confirmed: 'Pesanan dikonfirmasi',
+  status_changed: 'Status pesanan berubah',
+  invoice_link: 'Tautan invoice',
+  payment_reminder: 'Pengingat pelunasan',
+  subscription_trial_ending: 'Uji coba akan berakhir',
+  subscription_due: 'Tagihan langganan',
+  subscription_suspended: 'Toko ditangguhkan',
+}
+
+export const categories: Record<string, string> = {
+  tenant: 'Tenant',
+  subscription: 'Langganan',
+  booking: 'Booking',
+  payment: 'Pembayaran',
+  deposit: 'Deposit',
+  document: 'Dokumen',
+  invoice: 'Invoice',
+  inspection: 'Inspeksi',
+  maintenance: 'Perawatan',
+  whatsapp: 'WhatsApp',
+}
+
+export const actions: Record<string, string> = {
+  'tenant.updated_by_super_admin': 'Tenant diubah admin platform',
+  'tenant.settings_updated': 'Pengaturan toko diubah',
+  'subscription.reminder_sent': 'Pengingat dikirim',
+  'subscription.suspended': 'Toko ditangguhkan',
+  'subscription.invoice_issued': 'Tagihan diterbitkan',
+  'subscription.paid': 'Langganan dibayar',
+  'subscription.payment_started': 'Pembayaran dimulai',
+  'subscription.duplicate_payment': 'Pembayaran ganda',
+  'subscription.payment_refunded': 'Pembayaran dikembalikan',
+  'booking.created': 'Booking dibuat',
+  'booking.status_changed': 'Status booking diubah',
+  'booking.vehicle_reassigned': 'Unit booking diganti',
+  'payment.recorded': 'Pembayaran dicatat',
+  'payment.confirmed': 'Pembayaran dikonfirmasi',
+  'payment.rejected': 'Pembayaran ditolak',
+  'payment.refunded': 'Dana dikembalikan',
+  'deposit.received': 'Deposit diterima',
+  'deposit.settled': 'Deposit diselesaikan',
+  'document.uploaded': 'Dokumen diunggah',
+  'document.viewed': 'Dokumen dilihat',
+  'document.reviewed': 'Dokumen diperiksa',
+  'invoice.link_sent': 'Tautan invoice dikirim',
+  'inspection.saved': 'Inspeksi disimpan',
+  'maintenance.created': 'Perawatan ditambahkan',
+  'maintenance.updated': 'Perawatan diubah',
+  'whatsapp.retried': 'Pesan dikirim ulang',
+}
