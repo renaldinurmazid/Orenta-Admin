@@ -1,4 +1,4 @@
-const BASE = `${import.meta.env.VITE_API_URL ?? ''}/api/admin`
+const BASE = `${(import.meta.env.VITE_API_URL ?? '').replace(/\/+$/, '')}/api/admin`
 const TOKEN_KEY = 'sewarapi-admin-token'
 
 // sessionStorage: the token is gone when the tab is closed.
